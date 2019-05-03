@@ -15,6 +15,7 @@ Subsample imaged is consistent with the sample volume counted under the microsco
 ## Flow Diagram
 
 * Imaging System
+![](https://github.com/hab-spc/LIVIS/blob/master/FlowDiagrams/ImagingSystem.png)
 * Rinsing System
 * Backflush Flow Adjust System
 
