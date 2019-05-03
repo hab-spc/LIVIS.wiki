@@ -19,6 +19,7 @@ Subsample imaged is consistent with the sample volume counted under the microsco
 * Rinsing System
 ![](https://github.com/hab-spc/LIVIS/blob/master/FlowDiagrams/RinsingSystem.png)
 * Backflush Flow Adjust System
+![](https://github.com/hab-spc/LIVIS/blob/master/FlowDiagrams/BackflushFlow.png)
 
 ##  Experimental Protocol
 (To be written)
