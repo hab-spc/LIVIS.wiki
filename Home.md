@@ -14,7 +14,7 @@ Subsample imaged is consistent with the sample volume counted under the microsco
 
 ## Flow Diagram
 
-* Imaging System
+* ![Imaging System](![](/Users/snehakondur/Downloads/Imaging.png))
 * Rinsing System
 * Backflush Flow Adjust System
 
