@@ -13,7 +13,10 @@ Invitro Imaging is used to establish credibility between comparing abundance est
 Subsample imaged is consistent with the sample volume counted under the microscope. 
 
 ## Flow Diagram
-(Yet to Plug in)
+
+* Imaging System
+* Rinsing System
+* Backflush Flow Adjust System
 
 ##  Experimental Protocol
 (To be written)
