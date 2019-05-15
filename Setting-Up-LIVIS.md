@@ -6,3 +6,10 @@
 
 `ssh-copy-id demo@198.51.100.0`
 
+
+# Repo initialization
+```
+git clone https://github.com/hab-spc/LIVIS.git hab_invitro
+git submodule update --init
+```
+
