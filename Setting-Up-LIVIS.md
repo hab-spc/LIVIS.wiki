@@ -13,3 +13,10 @@ git clone https://github.com/hab-spc/LIVIS.git hab_invitro
 git submodule update --init
 ```
 
+# Running the script
+Specify image directory
+```source_path="sampleImgs"
+img_dir="$svcl_dir/images/20190514_001/"
+dest_path="$ssh_key:$img_dir"
+```
+After this specification, simply run `bash deploy.sh`
