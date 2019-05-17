@@ -10,8 +10,10 @@
 # Repo initialization
 ```
 git clone https://github.com/hab-spc/LIVIS.git hab_invitro
-git submodule update --init
+git submodule update --init --recursive
 ```
+When updating repo with submodules use:
+`git submodule update --recursive --remote`
 
 # Running the script
 Specify image directory
