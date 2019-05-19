@@ -16,18 +16,18 @@ Experiment consists of collecting bucket sample and conducting both a microscopy
 Subsample imaged is consistent with the sample volume counted under the microscope. 
 
 #### Methodology:
-1. Collect a bucket of water sample from the surface of the ocean (Location: Scripps Pier)
-2. Conduct Microscopy Analysis:
-* Concentrate the water sample using Utermohl method
-* Draw a subsample of 2.5ml and place it on a cover slide
-* Examine under an inverted microscope and estimate the plankton concentration in cells/ml
-3. Conduct In Vitro Analysis:
-* Obtain 3 liter bucket sample from the water sample collected 
-* Perform the lab imaging on each subsample 
-* Deploy the trained classifier on the images and obtain the class predictions for each sample
-* Validate XXX predicted images for ground truth
-* Estimate the plankton concentration for each subsample
-* Calculate the mean plankton concentrations across the subsamples
-4. Automatically generate plot of In-Vitro abundance estimates against the Microscopic abundance estimates  and observe the correlation among the data points.
+> 1. Collect a bucket of water sample from the surface of the ocean (Location: Scripps Pier)
+> 2. Conduct Microscopy Analysis:
+> * Concentrate the water sample using Utermohl method
+> * Draw a subsample of 2.5ml and place it on a cover slide
+> * Examine under an inverted microscope and estimate the plankton concentration in cells/ml
+> 3. Conduct In Vitro Analysis:
+> * Obtain 3 liter bucket sample from the water sample collected 
+> * Perform the lab imaging on each subsample 
+> * Deploy the trained classifier on the images and obtain the class predictions for each sample
+> * Validate XXX predicted images for ground truth
+> * Estimate the plankton concentration for each subsample
+> * Calculate the mean plankton concentrations across the subsamples
+> 4. Automatically generate plot of In-Vitro abundance estimates against the Microscopic abundance estimates  and observe the correlation among the data points.
 
 
