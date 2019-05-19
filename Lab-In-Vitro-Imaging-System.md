@@ -1,4 +1,4 @@
-## Flow Diagram
+## Flow Diagrams
 
 * Imaging System
 ![](https://github.com/hab-spc/LIVIS/blob/master/FlowDiagrams/ImagingSystem.png)
