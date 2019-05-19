@@ -31,18 +31,3 @@ Subsample imaged is consistent with the sample volume counted under the microsco
 4. Automatically generate plot of In-Vitro abundance estimates against the Microscopic abundance estimates  and observe the correlation among the data points.
 
 
-
-
-
-
-
-
-## Flow Diagram
-
-* Imaging System
-![](https://github.com/hab-spc/LIVIS/blob/master/FlowDiagrams/ImagingSystem.png)
-* Rinsing System
-![](https://github.com/hab-spc/LIVIS/blob/master/FlowDiagrams/RinsingSystem.png)
-* Backflush Flow Adjust System
-![](https://github.com/hab-spc/LIVIS/blob/master/FlowDiagrams/BackflushFlow.png)
-
