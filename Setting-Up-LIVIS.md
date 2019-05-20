@@ -16,9 +16,30 @@ When updating repo with submodules use:
 `git submodule update --recursive --remote`
 
 # Running the script
-Specify image directory
-```source_path="sampleImgs"
-img_dir="$svcl_dir/images/20190514_001/"
-dest_path="$ssh_key:$img_dir"
+Three steps to get images and deploy the model.
+1. Run camera
 ```
-After this specification, simply run `bash deploy.sh`
+# MATE terminal
+cd Desktop
+./run_camera
+```
+Save unix created folder. Check for the latest timestamp by `ls -all /home/odroid/data`.
+2. Download images to local dir
+```
+# LOCAL terminal
+./autoDownload.sh
+# enter date dir
+20190516/002
+# enter remote unix converted date dir
+XXXXXXXXXXXX
+tar
+```
+3. Deploy classifier
+```
+cd /Users/spcuser/Desktop/LIVIS/LIVIS_automate
+./deploy.sh
+# enter date directory
+20190516/002/0000000000
+```
+4. View images
+http://www.svcl.ucsd.edu/people/lekevin/plankton/hab_in_vitro/images/20190516/002/0000000000_static_html/spcdata.html
