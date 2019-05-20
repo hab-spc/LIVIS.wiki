@@ -32,7 +32,7 @@ Save unix created folder. Check for the latest timestamp by `ls -all /home/odroi
 20190516/002
 # enter remote unix converted date dir
 XXXXXXXXXXXX
-tar
+tar xopf /Users/spcuser/Documents/20190516/002/0000000000.tar.gz
 ```
 3. Deploy classifier
 ```
