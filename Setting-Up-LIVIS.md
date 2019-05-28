@@ -17,30 +17,27 @@ When updating repo with submodules use:
 
 # Running the script
 Three steps to get images and deploy the model.
-1. Run camera
+1. Log into SVCL Server
+
+2. Open CoRD
 ```
-# MATE terminal
-cd Desktop
-./run_camera
+open -a coRD
 ```
-Save unix created folder. Check for the latest timestamp by `ls -all /home/odroid/data`.
-2. Download images to local dir
+
+3. Mount data volume
 ```
-# LOCAL terminal
-./autoDownload.sh
-# enter date dir
-20190516/002
-# enter remote unix converted date dir
-XXXXXXXXXXXX
-tar xopf /Users/spcuser/Documents/20190516/002/0000000000.tar.gz
+#username odroid | pw: odroid
+open smb://spcuser:odroid@192.168.1.110
 ```
-3. Deploy classifier
+
+4. Deploy imaging system
 ```
-cd /Users/spcuser/Desktop/LIVIS/LIVIS_automate
+cd ~/Desktop/LIVIS/LIVIS_automate
 ./deploy.sh
-# enter date directory
-20190516/002/0000000000
 ```
+
+5. Enter date directory `20190523/001`
+
 4. View images
 http://www.svcl.ucsd.edu/people/lekevin/plankton/hab_in_vitro/images/20190516/002/0000000000_static_html/spcdata.html
 
