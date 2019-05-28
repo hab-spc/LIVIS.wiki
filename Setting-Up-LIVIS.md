@@ -46,3 +46,10 @@ http://www.svcl.ucsd.edu/people/lekevin/plankton/hab_in_vitro/images/20190516/00
 ```
 python export_data.py /Users/spcuser/Documents/$date/00000_static_html/js/database.js
 ```
+
+
+# Common Q&A
+Manual save
+```
+scp -r plankton@gpu1:/data6/phytoplankton-db/hab_in_vitro/images/20190528/001/00000_static_html /Volumes/LACIE\ SHARE/20190528
+```
