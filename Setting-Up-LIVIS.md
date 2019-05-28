@@ -43,3 +43,9 @@ cd /Users/spcuser/Desktop/LIVIS/LIVIS_automate
 ```
 4. View images
 http://www.svcl.ucsd.edu/people/lekevin/plankton/hab_in_vitro/images/20190516/002/0000000000_static_html/spcdata.html
+
+
+# Export data back to svcl server
+```
+python export_data.py /Users/spcuser/Documents/$date/00000_static_html/js/database.js
+```
