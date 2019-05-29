@@ -25,6 +25,7 @@ open -a coRD
 ```
 
 3. Mount data volume
+After running the command below and logging in, select `data` as the volume to mount. If it doesn't show, it might already be mounted. To verify, go onto the finder and check under `/Volumes/` to see if it is there.
 ```
 #username odroid | pw: odroid
 open smb://spcuser:odroid@192.168.1.110
@@ -38,8 +39,6 @@ cd ~/Desktop/LIVIS/LIVIS_automate
 
 5. Enter date directory `20190523/001`
 
-4. View images
-http://www.svcl.ucsd.edu/people/lekevin/plankton/hab_in_vitro/images/20190516/002/0000000000_static_html/spcdata.html
 
 
 # Export data back to svcl server
@@ -49,7 +48,28 @@ python export_data.py /Users/spcuser/Documents/$date/00000_static_html/js/databa
 
 
 # Common Q&A
-Manual save
+**How to fix computer problems 101, when working with an engineer:**
+1. Send a screenshot of the error
+2. Explain what the error is
+3. Explain how you got the error
+4. Explain what was the result you were expecting
+5. Be patient :) The data isn't going anywhere
+
+# ============== Begin Common Q&A ============== # 
+Q: Imaging isn't taking place?/Getting stuck on `Camera starts in 5 seconds...`?
+> - A: Hit `Ctrl-C`. It should exit the script. Next just run `./deploy.sh` again. The error could be due to the camera acting slow, so we just need to reset it.
+Q: CUDA_Memory error?
+> - A: This means that the GPU is full. At this point, notify the engineering team that you received a GPU error and need to run the prediction again. Give them the date directory you've entered.
+
+Engineering team: To resolve this, deploy the classifier again from another GPU card.
 ```
-scp -r plankton@gpu1:/data6/phytoplankton-db/hab_in_vitro/images/20190528/001/00000_static_html /Volumes/LACIE\ SHARE/20190528
+cd "$root/LIVIS_automate/hab-ml/"
+deploy_data="$root/images/< DATE >/00000"
+CUDA_VISIBLE_DEVICES=< GPU CARD > python main.py --mode deploy --batch_size 16 --deploy_data $deploy_data --model_dir $model_dir --lab_config
 ```
+Q: The terminal said it finished predicting, but no predictions on image screen?
+> - A: It might be rare for this to happen, but this would usually be due to an update to the `addPredictions.py` script and not making the changes full circle. To resolve this, hit up an engineer. At this point, the images won't be saved to the local machine, so you should retrieve with the following command:
+```
+scp -r plankton@gpu1:/data6/phytoplankton-db/hab_in_vitro/images/<DATE + SMPL> /Volumes/LACIE\ SHARE/< DATE >
+```
+# ============== End Common Q&A ============== # 
