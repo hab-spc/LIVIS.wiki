@@ -55,7 +55,7 @@ python export_data.py /Users/spcuser/Documents/$date/00000_static_html/js/databa
 4. Explain what was the result you were expecting
 5. Be patient :) The data isn't going anywhere
 
-# ========== Begin Common Q&A ========== # 
+# ======== Begin Common Q&A ======== # 
 Q: Imaging isn't taking place?/Getting stuck on `Camera starts in 5 seconds...`?
 > - A: Hit `Ctrl-C`. It should exit the script. Next just run `./deploy.sh` again. The error could be due to the camera acting slow, so we just need to reset it.
 Q: CUDA_Memory error?
