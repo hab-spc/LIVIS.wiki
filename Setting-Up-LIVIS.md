@@ -1,4 +1,7 @@
-# SSH Authentication
+# Setting up the LIVIS
+First clone the repo then follow the next couple of steps until `Running the Script`.
+
+## SSH Authentication
 
 `ssh-keygen -t rsa`
 
@@ -6,14 +9,15 @@
 
 `ssh-copy-id demo@198.51.100.0`
 
-
-# Repo initialization
+## Repo initialization
 ```
 git clone https://github.com/hab-spc/LIVIS.git hab_invitro
 git submodule update --init --recursive
 ```
 When updating repo with submodules use:
 `git submodule update --recursive --remote`
+
+**Set up done!**
 
 # Running the script
 Three steps to get images and deploy the model.
@@ -58,6 +62,7 @@ python export_data.py /Users/spcuser/Documents/$date/00000_static_html/js/databa
 # ======== Begin Common Q&A ======== # 
 Q: Imaging isn't taking place?/Getting stuck on `Camera starts in 5 seconds...`?
 > - A: Hit `Ctrl-C`. It should exit the script. Next just run `./deploy.sh` again. The error could be due to the camera acting slow, so we just need to reset it.
+
 Q: CUDA_Memory error?
 > - A: This means that the GPU is full. At this point, notify the engineering team that you received a GPU error and need to run the prediction again. Give them the date directory you've entered.
 
