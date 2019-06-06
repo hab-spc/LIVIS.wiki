@@ -20,30 +20,40 @@ When updating repo with submodules use:
 **Set up done!**
 
 # Running the script
+Prior steps:
+0. Open a local terminal on the mac
+
 Three steps to get images and deploy the model.
-1. Log into SVCL Server
+1. Log into SVCL Server (Cisco Anyconnect)
 
 2. Open CoRD
 ```
 open -a coRD
 ```
+Log into the HAB server.
+This is only to open up the remote computer access. We will not be using the coRD terminal.
 
-3. Mount data volume
-After running the command below and logging in, select `data` as the volume to mount. If it doesn't show, it might already be mounted. To verify, go onto the finder and check under `/Volumes/` to see if it is there.
+3. Mount data volume (All steps, including this step, should be executed on the local terminal)
+Go back to your local terminal and run the command below. After running the command below and logging in, select `data` as the volume to mount. If it doesn't show, it might already be mounted. To verify, go onto the finder and check under `Shared/192.168.1.110` to see if the `data` is there.
 ```
 #username odroid | pw: odroid
 open smb://spcuser:odroid@192.168.1.110
 ```
+
+Expected screen login:
+
 
 4. Deploy imaging system
 ```
 cd ~/Desktop/LIVIS/LIVIS_automate
 ./deploy.sh
 ```
+Expected output: Computer should ask for the date directory in this format: 
+"Enter date and sample run for data storage location, followed by [ENTER]:"
 
 5. Enter date directory `20190523/001`
 
-
+6. Secure copy the data back to the local directory
 
 # Export data back to svcl server
 ```
