@@ -87,4 +87,12 @@ Q: The terminal said it finished predicting, but no predictions on image screen?
 ```
 scp -r plankton@gpu1:/data6/phytoplankton-db/hab_in_vitro/images/<DATE + SMPL> /Volumes/LACIE\ SHARE/< DATE >
 ```
+Q: Need to rerun spcconvert?
+> - A: Below are handy commands for it:
+```
+date=<DATE/SMPL> #20190530/001
+root_dir=/data6/phytoplankton-db/hab_in_vitro
+cd "$root_dir/LIVIS_automate/SPCConvert"
+python spcconvert.py "../../images/$date/00000"
+```
 # ========== End Common Q&A ========== # 
